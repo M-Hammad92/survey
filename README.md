@@ -76,9 +76,14 @@ cypress-theysaid/
 
 ## 🐛 Bonus Bug Found
 
-**Bug:** [See issue report in repo or session recording]
-
+**Bug1 - Security:** I should not be able to log in using Gmail, while I am not registered
+**Bug2 - UX:** The "Chat" pop-up should not overlay on the "Project" pop-up
+**Bug3 - Function:** The AI voice is not reflected after adding "New Option" 
 ---
 
+## Repo URL
+https://github.com/M-Hammad92/survey.git
+
+
 ## 📹 Session Recording
-[Google Drive Recording Link — added after submission]
+[[Google Drive Recording Link — added after submission]](https://drive.google.com/file/d/1nck23miIv5Z8C_dGUtjEH9CyQY4Tdc63/view?usp=sharing)
