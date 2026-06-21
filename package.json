@@ -1,0 +1,12 @@
+{
+  "name": "theysaid-e2e-tests",
+  "version": "1.0.0",
+  "description": "Cypress E2E tests for TheySaid app - evo.dev.theysaid.io",
+  "scripts": {
+    "cy:run": "cypress run",
+    "cy:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^13.0.0"
+  }
+}
